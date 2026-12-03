@@ -1,0 +1,12 @@
+nibabel
+numpy
+scipy
+matplotlib
+imageio
+imageio-ffmpeg
+pandas
+scikit-learn
+pyyaml
+tqdm
+transformers
+accelerate
